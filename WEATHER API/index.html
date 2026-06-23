@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="theme">
+    <button onclick="toggleTheme()">🌙 Theme</button>
+</div>
+
+<div class="container">
+
+    <h1>Weather Forecast App</h1>
+
+    <div class="search-box">
+        <input type="text" id="city" placeholder="Enter City">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="loader" class="loader"></div>
+
+    <div class="weather-card">
+
+        <h2 id="cityName"></h2>
+
+        <img id="icon" width="100">
+
+        <p id="temp"></p>
+        <p id="condition"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+
+    </div>
+
+    <h2>3-Day Forecast</h2>
+
+    <div id="forecast"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

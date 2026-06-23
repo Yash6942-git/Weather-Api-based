@@ -1,0 +1,66 @@
+body{
+    font-family:Arial;
+    text-align:center;
+    background:linear-gradient(135deg,#74ebd5,#ACB6E5);
+    min-height:100vh;
+}
+
+.container{
+    width:80%;
+    max-width:600px;
+    margin:auto;
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+}
+
+.search-box{
+    margin:20px;
+}
+
+input{
+    padding:10px;
+    width:60%;
+}
+
+button{
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+.dark{
+    background:#222;
+    color:white;
+}
+
+.loader{
+    border:5px solid #f3f3f3;
+    border-top:5px solid blue;
+    border-radius:50%;
+    width:40px;
+    height:40px;
+    margin:auto;
+    display:none;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+#forecast{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.forecast-card{
+    background:#f5f5f5;
+    padding:10px;
+    margin:10px;
+    border-radius:10px;
+    width:120px;
+}
